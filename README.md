@@ -42,10 +42,11 @@ Three validation scenarios were tested:
 Screenshots of the checks and results are available in the `screenshots` folder.
 
 ## Project Files
-- `retail_sales_clean.csv` – cleaned dataset.
-- `retail_sales_cleaning.sql` – SQL cleaning script.
-- `quality_log.md` – detailed data quality checks and validation results.
-- `screenshots/` – evidence of the cleaning and validation process.
+
+- [Cleaned Dataset](data/retail_sales_clean.csv)
+- [SQL Cleaning Script](sql/retail_sales_cleaning.sql)
+- [Quality Log](documentation/quality_log.md)
+- [Screenshots](screenshots/)
 
 ## Conclusion
 This project demonstrates the use of SQL to identify and address data quality issues, validate transaction records, and prepare a reliable dataset for analysis.
