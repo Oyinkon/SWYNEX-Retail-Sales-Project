@@ -43,10 +43,10 @@ Screenshots of the checks and results are available in the `screenshots` folder.
 
 ## Project Files
 
-- [Cleaned Dataset](data/retail_sales_clean.csv)
-- [SQL Cleaning Script](sql/retail_sales_cleaning.sql)
-- [Quality Log](documentation/quality_log.md)
-- [Screenshots](screenshots/)
+- [Cleaned Dataset](retail_sales_clean)
+- [SQL Cleaning Script](Retail_sales_cleaning.sql)
+- [Quality Log](Quality_log.md)
+- [Screenshots](Screenshots/)
 
 ## Conclusion
 This project demonstrates the use of SQL to identify and address data quality issues, validate transaction records, and prepare a reliable dataset for analysis.
